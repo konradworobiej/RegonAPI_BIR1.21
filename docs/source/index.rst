@@ -7,7 +7,7 @@ Client for Polish GUS Regon Database (BIR)
 
 
 Highlights:
-  * Supports BIR v1 and BIR v1.1
+  * Supports BIR v1, v1.1, v1.2, and v1.21
   * Searching for information about business entities by: KRS, REGON and NIP
   * Fetching business entities reports
   * API messages available in English and Polish language

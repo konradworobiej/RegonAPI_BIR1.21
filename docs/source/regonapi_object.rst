@@ -15,7 +15,7 @@ You can initialize the object using the following code:
 
   from RegonAPI import RegonAPI
 
-  # bir1 bir1.1 ...
+  # bir1 bir1.1 bir1.2 bir1.21 ...
   api = RegonAPI(bir_version="bir1")
 
 To see all available BIR versions click here :doc:`bir_versions`
