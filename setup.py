@@ -26,6 +26,6 @@ setuptools.setup(
     ],
     install_requires=[
         "zeep >= 3.3,<4.3",
-        "beautifulsoup4 >= 4.7,<4.13",
+        "beautifulsoup4 >= 4.11,<4.13",
     ],
 )
