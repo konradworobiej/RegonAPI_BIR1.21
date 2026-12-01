@@ -25,7 +25,7 @@ setuptools.setup(
         "Environment :: Console",
     ],
     install_requires=[
-        "zeep >= 3.3,<4.3",
+        "zeep >= 3.3,<5",
         "beautifulsoup4 >= 4.11,<4.13",
     ],
 )
